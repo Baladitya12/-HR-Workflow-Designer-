@@ -1,0 +1,95 @@
+.config-panel {
+  width: 320px;
+  background-color: var(--bg-secondary);
+  border-left: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+}
+
+.config-panel.empty {
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.config-header {
+  padding: 16px;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.config-header h2 {
+  font-size: 1rem;
+}
+
+.node-badge {
+  font-size: 0.65rem;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background-color: var(--bg-panel);
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.node-badge[data-type="startNode"] { background: rgba(59, 130, 246, 0.2); color: #93C5FD; }
+.node-badge[data-type="taskNode"] { background: rgba(16, 185, 129, 0.2); color: #6EE7B7; }
+.node-badge[data-type="approvalNode"] { background: rgba(245, 158, 11, 0.2); color: #FCD34D; }
+.node-badge[data-type="automatedStepNode"] { background: rgba(139, 92, 246, 0.2); color: #C4B5FD; }
+.node-badge[data-type="endNode"] { background: rgba(239, 68, 68, 0.2); color: #FCA5A5; }
+
+.config-body {
+  padding: 16px;
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+
+.req {
+  color: var(--accent-red);
+}
+
+.checkbox-group {
+  flex-direction: row;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.checkbox-group input {
+  width: auto;
+  cursor: pointer;
+}
+
+.config-footer {
+  padding: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+.delete-btn {
+  width: 100%;
+  background: transparent;
+  color: var(--accent-red);
+  border: 1px solid var(--accent-red);
+  justify-content: center;
+}
+
+.delete-btn:hover {
+  background: rgba(239, 68, 68, 0.1);
+}
